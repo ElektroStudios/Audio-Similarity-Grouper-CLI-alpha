@@ -1,5 +1,5 @@
 
-# Private chat:
+# Private conversation:
 # https://gemini.google.com/app/1a98457d801f5010
 
 import os
@@ -25,8 +25,8 @@ warnings.filterwarnings("ignore")
 # ==============================================================================
 # CONFIGURATION
 # ==============================================================================
-INPUT_DIR = r"C:\Users\Administrador\Downloads\Music\2020-2029"
-OUTPUT_DIR = r"v:\Yamnet_music_2020-2029_classified"
+INPUT_DIR = r"C:\Music"
+OUTPUT_DIR = r"C:\Grouped Music"
 CACHE_DB_PATH = str(Path(__file__).resolve().parent / "yamnet_embeddings_cache.db")
 CACHE_CONFIG_PATH = str(Path(CACHE_DB_PATH).with_suffix(".config.json"))
 FFMPEG_PATH = r"C:\Program Files\FFMpeg\ffmpeg.exe"
