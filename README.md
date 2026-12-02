@@ -1,7 +1,9 @@
 # Audio Similarity Grouper — CLI (Alpha)
 
 > [!IMPORTANT]
-> This is an early Python CLI prototype of [Audio Similarity Grouper](https://github.com/ElektroStudios/Audio-Similarity-Grouper), preserved for historical reference. Visit the linked repository for the complete application.
+> This repository is archived and no longer maintained. It contains an early Python CLI prototype of [Audio Similarity Grouper](https://github.com/ElektroStudios/Audio-Similarity-Grouper), preserved for historical reference only.
+>
+> No further updates, bug fixes or technical support will be provided.
 
 ## Overview
 
